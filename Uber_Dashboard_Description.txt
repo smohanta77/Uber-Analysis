@@ -1,0 +1,43 @@
+Uber Ride Analytics Dashboard (Power BI)
+
+This project presents an end-to-end Uber Ride Analytics Dashboard built in Power BI to analyze ride performance, revenue trends, rider behavior, vehicle contribution, and demand patterns across different time periods and locations.
+
+The primary objective of this dashboard is to help ride-hailing operations teams make data-driven decisions regarding resource allocation, customer experience improvement, pricing strategy, and performance tracking.
+
+I learned and developed this dashboard using YouTube tutorials, applying my understanding of data modeling, Power Query transformations, and DAX-based KPIs to convert raw data into meaningful insights.
+
+Dashboard Structure & Insights:
+
+1. Overview Page
+- Completed Bookings, Lost Bookings, Revenue
+- Total Distance and Average Distance
+- Monthly and Quarterly Booking & Revenue Trends
+- Revenue by Vehicle Type
+- Top Pickup and Drop Locations
+- Rider and Driver Ratings
+
+2. Vehicle Performance Page
+- Booking Count & Revenue by Vehicle Type
+- Contribution % by Vehicle Category
+- Monthly Performance Comparison
+
+3. Rider Insights Page
+- First-Time, Returning, and Regular Riders
+- Cancellation Reason Analysis
+- Bookings by Payment Method
+- Rider-Level Data Table
+
+4. Location & Demand Page
+- Monthly Total Distance Trends
+- Distance by Vehicle Category
+- Busy Time Slot Heatmap
+- High Demand Local Areas
+
+Tools Used:
+Power BI, Power Query, DAX, Data Modeling
+
+Key Outcomes:
+- Clear visibility into operational performance
+- Reduction of lost ride opportunities
+- Better fleet allocation and demand forecasting
+- Understanding of customer behavior patterns
